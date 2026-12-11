@@ -29,10 +29,10 @@ const MAX_PRICE_RISE = 2.0;
 const MAX_AGE_SLOTS = 9000; // only chase coins in roughly their first half hour
 
 // Exit rules, as multiples of the entry price.
-const TAKE_PROFIT = 1.35;
-const STOP_LOSS = 0.88;
-const TRAIL_ARM = 1.22; // trailing stop arms once up 22%
-const TRAIL_DROP = 0.88; // ...and exits 12% below the peak
+const TAKE_PROFIT = 1.60;
+const STOP_LOSS = 0.85;
+const TRAIL_ARM = 1.30; // trailing stop arms once up 22%
+const TRAIL_DROP = 0.85; // ...and exits 12% below the peak
 const MAX_HOLD_SLOTS = 14000; // roughly 50 minutes, then leave regardless
 const STALE_SLOTS = 5000; // no new high for this long and not in profit: leave
 
