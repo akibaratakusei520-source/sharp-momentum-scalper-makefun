@@ -19,13 +19,13 @@ const SOL = Number(LAMPORTS_PER_SOL);
 // several SOL of real reserve before a meaningful order fits under it.
 const STAKE_SOL = 0.015;
 const MIN_BUY_SOL = 0.011;
-const MIN_REAL_RESERVE_SOL = 3;
-const MAX_REAL_RESERVE_SOL = 70;
-const MIN_TRADES = 15;
-const MIN_BUYERS = 10;
-const MIN_BUY_SHARE = 0.75;
-const MIN_PRICE_RISE = 1.25; // vs. the price at creation
-const MAX_PRICE_RISE = 2.2;
+const MIN_REAL_RESERVE_SOL = 4;
+const MAX_REAL_RESERVE_SOL = 60;
+const MIN_TRADES = 20;
+const MIN_BUYERS = 12;
+const MIN_BUY_SHARE = 0.78;
+const MIN_PRICE_RISE = 1.35; // vs. the price at creation
+const MAX_PRICE_RISE = 2.0;
 const MAX_AGE_SLOTS = 9000; // only chase coins in roughly their first half hour
 
 // Exit rules, as multiples of the entry price.
