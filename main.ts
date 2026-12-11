@@ -17,14 +17,14 @@ const SOL = Number(LAMPORTS_PER_SOL);
 // Entry filters, tuned so a typical fill is a few hundredths of a SOL:
 // the per-order cap is 1% of a curve's real SOL reserve, so a coin needs
 // several SOL of real reserve before a meaningful order fits under it.
-const STAKE_SOL = 0.03;
-const MIN_BUY_SOL = 0.02;
-const MIN_REAL_RESERVE_SOL = 5;
-const MAX_REAL_RESERVE_SOL = 60;
-const MIN_TRADES = 35;
-const MIN_BUYERS = 20;
-const MIN_BUY_SHARE = 0.80;
-const MIN_PRICE_RISE = 1.50; // vs. the price at creation
+const STAKE_SOL = 0.015;
+const MIN_BUY_SOL = 0.011;
+const MIN_REAL_RESERVE_SOL = 3;
+const MAX_REAL_RESERVE_SOL = 70;
+const MIN_TRADES = 15;
+const MIN_BUYERS = 10;
+const MIN_BUY_SHARE = 0.75;
+const MIN_PRICE_RISE = 1.25; // vs. the price at creation
 const MAX_PRICE_RISE = 2.2;
 const MAX_AGE_SLOTS = 9000; // only chase coins in roughly their first half hour
 
