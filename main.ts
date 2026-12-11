@@ -21,11 +21,11 @@ const STAKE_SOL = 0.03;
 const MIN_BUY_SOL = 0.02;
 const MIN_REAL_RESERVE_SOL = 5;
 const MAX_REAL_RESERVE_SOL = 60;
-const MIN_TRADES = 25;
-const MIN_BUYERS = 15;
+const MIN_TRADES = 35;
+const MIN_BUYERS = 20;
 const MIN_BUY_SHARE = 0.80;
-const MIN_PRICE_RISE = 1.30; // vs. the price at creation
-const MAX_PRICE_RISE = 2.0;
+const MIN_PRICE_RISE = 1.50; // vs. the price at creation
+const MAX_PRICE_RISE = 2.2;
 const MAX_AGE_SLOTS = 9000; // only chase coins in roughly their first half hour
 
 // Exit rules, as multiples of the entry price.
