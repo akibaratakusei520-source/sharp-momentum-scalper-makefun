@@ -7,7 +7,8 @@
 // position on a fixed rule (take profit, stop loss, trailing stop, or a
 // time stop) so no single coin can bleed the 10 SOL bankroll. It never
 // averages down and never re-enters a coin it has already traded, which
-// keeps the round-trip count spread across distinct mints.
+// keeps the round-trip count spread across distinct mints. Capital
+// preservation first: a skipped coin costs nothing, a bad fill does.
 
 import { runBot, LAMPORTS_PER_SOL } from './vendor/makefun-bot.ts';
 import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
@@ -149,7 +150,7 @@ function entryOrders(state: BotState, batch: Batch, orders: OrderInput[]): void 
   const txFee = state.txFeeLamports();
 
   // Rank this slot's candidates by buy-flow strength so the strongest
-  // coins get the limited position slots first.
+  // coins get the limited position slots first; weaker flow waits.
   const candidates: { mint: string; score: number }[] = [];
   for (const [mint, t] of tracks) {
     if (traded.has(mint) || state.positions.has(mint)) continue;
